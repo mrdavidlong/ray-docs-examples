@@ -1,6 +1,8 @@
 """
 Passing object refs to tasks.
 
+Docs: https://docs.ray.io/en/latest/ray-core/tasks.html#passing-object-refs-to-ray-tasks
+
 - An object ref can be passed as an argument; inside the task it arrives as
   the underlying value, not the ref.
 - The second task won't run until the first finishes (Ray tracks the dependency).

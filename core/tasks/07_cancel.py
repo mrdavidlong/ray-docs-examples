@@ -1,6 +1,8 @@
 """
 Cancelling tasks.
 
+Docs: https://docs.ray.io/en/latest/ray-core/tasks.html#cancelling-tasks
+
 - ray.cancel(ref) cancels a pending or running task.
 - Calling ray.get() on a cancelled task raises TaskCancelledError.
 """

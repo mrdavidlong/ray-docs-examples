@@ -1,6 +1,8 @@
 """
 Multiple returns.
 
+Docs: https://docs.ray.io/en/latest/ray-core/tasks.html#multiple-returns
+
 - By default a task returns ONE object ref, even if the function returns a tuple.
 - With num_returns=N, the task returns N separate refs, so each value can be
   fetched or passed on independently.

@@ -1,6 +1,8 @@
 """
 Remote functions and tasks.
 
+Docs: https://docs.ray.io/en/latest/ray-core/tasks.html#ray-remote-functions
+
 - @ray.remote turns a normal function into a Ray remote function.
 - Calling .remote() returns an object ref (a future) immediately and
   schedules a task on a worker process.

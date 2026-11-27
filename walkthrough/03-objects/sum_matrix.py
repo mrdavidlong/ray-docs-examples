@@ -1,6 +1,8 @@
 """
 Ray objects: the object store, ray.put(), and object references.
 
+Docs: https://docs.ray.io/en/latest/ray-core/walkthrough.html#passing-objects
+
 The docs list three ways to work with objects:
 1. Implicit creation: values returned by tasks/actors are stored automatically,
    and the caller gets back an object reference.

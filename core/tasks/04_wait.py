@@ -1,6 +1,8 @@
 """
 Waiting for partial results with ray.wait().
 
+Docs: https://docs.ray.io/en/latest/ray-core/tasks.html#waiting-for-partial-results
+
 - ray.get() blocks until ALL given tasks finish.
 - ray.wait() returns as soon as num_returns tasks are ready, so you can
   process results in completion order.

@@ -1,6 +1,8 @@
 """
 Specifying required resources.
 
+Docs: https://docs.ray.io/en/latest/ray-core/tasks.html#specifying-required-resources
+
 - Resource requirements go in @ray.remote(...) and can be overridden per call
   with .options(...).
 - Ray only schedules a task when a node has enough free resources.

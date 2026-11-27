@@ -1,6 +1,8 @@
 """
 Fault tolerance: retries.
 
+Docs: https://docs.ray.io/en/latest/ray-core/tasks.html#fault-tolerance
+
 - Ray retries tasks that fail due to system failures (e.g., a worker crash)
   by default.
 - Application exceptions are NOT retried unless you set retry_exceptions=True.

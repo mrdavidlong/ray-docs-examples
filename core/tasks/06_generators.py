@@ -1,6 +1,8 @@
 """
 Generators (streaming).
 
+Docs: https://docs.ray.io/en/latest/ray-core/ray-generator.html
+
 - A remote function that uses `yield` streams its results: each yielded value
   becomes available as soon as it's produced, before the task finishes.
 - Iterating over the returned generator gives you one object ref per value.
